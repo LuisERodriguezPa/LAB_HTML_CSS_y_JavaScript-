@@ -1,0 +1,11 @@
+body {
+    background-color: #1a1a2e; 
+    display: flex;        
+    justify-content: center;  
+    align-items: center;       
+    min-height: 100vh;         
+    padding: 20px; 
+}
+h1, h2 {
+    color:white
+}
